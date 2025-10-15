@@ -21,3 +21,6 @@ Este projeto consiste em duas partes:
 
 1. Cada tablet utiliza um aplicativo Flutter com um survey de 5 opções de avaliação.  
 2. O Flutter envia para o Firestore
+
+## Link do frontend exibindo o resultado da pesquisa
+- https://pesquisa-de-satisfacao.onrender.com
